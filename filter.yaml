@@ -1,0 +1,69 @@
+payload:
+  # Google / YouTube, excluding AI-specific entries owned by ai-web-services
+  - www.google.com
+  - accounts.google.com
+  - mail.google.com
+  - drive.google.com
+  - docs.google.com
+  - calendar.google.com
+  - photos.google.com
+  - translate.google.com
+  - play.google.com
+  - +.youtube.com
+  - +.youtu.be
+  - +.googlevideo.com
+  - +.ytimg.com
+  - +.gstatic.com
+  - +.googleusercontent.com
+  - +.services.googleapis.cn
+  - +.xn--ngstr-lra8j.com
+
+  # Social / messaging
+  - +.facebook.com
+  - +.fb.me
+  - +.fbcdn.net
+  - +.instagram.com
+  - +.threads.net
+  - +.x.com
+  - +.twitter.com
+  - +.t.co
+  - +.twimg.com
+  - +.whatsapp.com
+  - +.whatsapp.net
+  - +.telegram.org
+  - +.t.me
+  - +.discord.com
+  - +.discord.gg
+  - +.reddit.com
+
+  # Developer / productivity / reference
+  - +.github.com
+  - +.githubusercontent.com
+  - +.githubassets.com
+  - +.docker.com
+  - +.docker.io
+  - +.npmjs.com
+  - +.pypi.org
+  - +.pythonhosted.org
+  - +.stackoverflow.com
+  - +.wikipedia.org
+  - +.wikimedia.org
+  - +.medium.com
+  - +.dropbox.com
+  - +.box.com
+
+  # Apple edge cases from provider defaults
+  - developer.apple.com
+  - testflight.apple.com
+  - sandbox.itunes.apple.com
+  - itunes.apple.com
+  - +.apps.apple.com
+  - +.blobstore.apple.com
+  - cvws.icloud-content.com
+  - ocsp.apple.com
+  - ocsp.comodoca.com
+  - ocsp.usertrust.com
+  - ocsp.sectigo.com
+  - ocsp.verisign.net
+  - +.digicert.com
+  - +.apple-dns.net
